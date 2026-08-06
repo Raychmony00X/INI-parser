@@ -1,0 +1,23 @@
+[Section]
+var=1
+
+[Section1]
+var1=1
+var2=2
+
+[Section2]
+var2_1=3
+var2_2=4
+
+[Section3]
+name = John Doe
+port = 8080
+pi = 3.14
+pi_again = 3.14
+enabled = true
+
+[Section4]
+empty =
+
+[Section5]
+name = John;Wick
